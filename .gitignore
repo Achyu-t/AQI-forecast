@@ -4,3 +4,6 @@ fill_era5.py
 /dataset/Old datasets/
 Notebooks/
 JUST TEST/
+*.pth
+*.pkl 
+*.npy
